@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="login.css">
   <title>로그인</title>
   <style>
     * {
@@ -131,8 +132,10 @@
     <h1>Study Cafe</h1>
     <p>스터디카페 로그인</p>
 
+    <div id="message" class="message"></div>
     <form id="loginForm">
       <div class="form-group">
+    
         <label for="email">이메일</label>
         <input type="email" id="email" placeholder="이메일을 입력하세요" required />
       </div>
@@ -145,7 +148,7 @@
       <button type="submit" class="login-btn">로그인</button>
       <button type="button" id="resendBtn" class="verify-btn">인증 메일 다시 보내기</button>
     </form>
-
+    
     <div id="message" class="message"></div>
 
     <div class="bottom-links">
