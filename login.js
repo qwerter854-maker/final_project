@@ -28,6 +28,11 @@ loginForm.addEventListener("submit", async (e) => {
     }
 
     message.textContent = "로그인 성공!";
+
+    sessionStorage.setItem("loginUserEmail", user.email || "");
+    sessionStorage.setItem("loginUserName", user.displayName || "");
+    sessionStorage.setItem("loginUserUid", user.uid || "");
+
     window.location.href = "index.html";
 
   } catch (error) {
